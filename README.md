@@ -174,7 +174,7 @@ Response shape with placeholder values — field names follow the API reference.
 | `post.text` | string |  |
 | `post.user` | object |  |
 | `post.source` | string |  |
-| `post.video_url` | object |  |
+| `post.video_url` | null |  |
 | `post.created_at` | string |  |
 | `post.reposts_count` | integer |  |
 | `post.comments_count` | integer |  |
