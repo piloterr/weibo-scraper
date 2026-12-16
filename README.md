@@ -15,8 +15,8 @@ Use it for brand monitoring, social listening, influencer research, ad intellige
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Weibo Post Info API](#weibo-post-info-api) | `/v2/weibo/post/info` | 2 | Retrieve one public Weibo post by post id, including text, images, publish time, engagement counts, and author profile. |
-| [Weibo Search API](#weibo-search-api) | `/v2/weibo/search` | 2 | Search public Weibo posts by keywords. Each post includes the author, text, publish time, engagement counts, image, and video link. |
+| [Weibo Post Info API](#weibo-post-info-api) | `/v2/weibo/post/info` | 200 | Retrieve one public Weibo post by post id, including text, images, publish time, engagement counts, and author profile. |
+| [Weibo Search API](#weibo-search-api) | `/v2/weibo/search` | 200 | Search public Weibo posts by keywords. Each post includes the author, text, publish time, engagement counts, image, and video link. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Retrieve one public Weibo post by post id, including text, images, publish time, engagement counts, and author profile.
 
-`GET | POST https://api.piloterr.com/v2/weibo/post/info` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/weibo/post/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -184,7 +184,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Search public Weibo posts by keywords. Each post includes the author, text, publish time, engagement counts, image, and video link.
 
-`GET | POST https://api.piloterr.com/v2/weibo/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/weibo/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -368,7 +368,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/weibo/post/info` **2**, `/v2/weibo/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/weibo/post/info` **200**, `/v2/weibo/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Weibo API return?
 
